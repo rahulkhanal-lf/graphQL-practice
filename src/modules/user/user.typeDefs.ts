@@ -1,4 +1,4 @@
-export const typeDefs = `#graphql
+export const userTypeDefs = `#graphql
   type User {
     id: Int
     name: String

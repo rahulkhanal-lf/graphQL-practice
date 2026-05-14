@@ -1,6 +1,6 @@
-import prisma from '../db/prisma';
+import prisma from "../../db/prisma";
 
-export const resolvers = {
+export const userResolvers = {
   Query: {
     users: async () => {
       return await prisma.user.findMany();
